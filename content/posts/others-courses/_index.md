@@ -1,9 +1,9 @@
 ---
-title: "My Digital Hub 💡"
+title: "其他课程 📘"
 url: "/posts/others-courses/"
-date: 2026-07-14
+date: 2025-11-01
 draft: false
 hidemeta: true
 weight: 10
-description: "个人说说，个人生活记录。"
+description: "法考其他课程整理。"
 ---

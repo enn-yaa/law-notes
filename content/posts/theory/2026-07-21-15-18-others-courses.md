@@ -6,6 +6,8 @@ series: ["三人行"]
 categories: ["others-courses"]
 tags: ["静气"]
 description: "简短说明，如：一身静气沉稳内敛精要整理"
+aliases:
+  - /posts/theory/2026-07-21-15-18-theory-note/
 ---
 
 ## 📘 一身静气沉稳内敛
