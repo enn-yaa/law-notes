@@ -18,7 +18,10 @@ fi
 
 echo "🧱 构建 Hugo..."
 
-hugo --cleanDestinationDir
+# 先清理旧产物，避免已删除的页面残留在线上
+rm -rf public resources
+
+hugo --cleanDestinationDir --minify
 
 
 echo "📦 提交修改..."
