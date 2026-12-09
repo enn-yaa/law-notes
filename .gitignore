@@ -4,3 +4,7 @@
 # 注意: public/ 需提交到仓库，托管方 (Cloudflare) 从仓库读取该目录作为站点根目录。
 # 若忽略会导致线上内容停留在旧版本。resources/ 仍可忽略。
 resources/
+
+# 视频大文件不入库（实际托管在 Cloudflare R2: r2law.xuufaa.com）
+static/videos/
+public/videos/
