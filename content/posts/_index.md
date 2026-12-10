@@ -1,5 +1,5 @@
 ---
-title: "法考笔记 📒"
+title: "个人笔记 📒"
 date: 2025-11-01
 draft: false
 hidemeta: true

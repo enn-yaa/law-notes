@@ -1,14 +1,15 @@
 ---
-title: "法考笔记总览"
+title: "笔记总览"
 description: "涵盖民法、刑法、行政法、诉讼法、商经知、理论法、国际法等模块的学习笔记与真题整理。"
 ---
 
-欢迎来到 **法考笔记总览页** 📚  
+欢迎来到 **笔记总览页** 📚  
 这里集中展示本站所有学科的入口与资源，方便快速导航。
 
 ---
 
 {{< rawhtml >}}
+
 <style>
 ul.card{display:grid;list-style:none;padding:0;margin-top:1.4rem;text-align:center}
 ul.card li{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;border:1px solid rgba(0,0,0,.08);border-radius:10px;background:rgba(255,255,255,.3);user-select:none}
@@ -25,9 +26,11 @@ ul.resources{gap:.8rem;margin-top:1rem}
 ul.resources li{padding:.55rem 0}
 }
 </style>
+
 {{< /rawhtml >}}
 
 ### 📖 八大学科
+
 <ul class="card subjects">
   <li><a href="/posts/criminal/">刑　法</a></li>
   <li><a href="/posts/civil/">民　法</a></li>
@@ -42,6 +45,7 @@ ul.resources li{padding:.55rem 0}
 ---
 
 ### 📂 资料与其他
+
 <ul class="card resources">
   <li><a href="/pdfs-truepaper/">PDF资料库 📂</a></li>
   <li><a href="/others-courses/">其他课程 📘</a></li>

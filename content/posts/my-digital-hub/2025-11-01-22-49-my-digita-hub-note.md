@@ -43,15 +43,6 @@ aliases:
 
 ### 四、延伸阅读 / 参考资料
 
-- 《中华人民共和国公司法（2024修订）》  
+- [《中华人民共和国公司法（2024修订）》](https://r2law.xuufaa.com/PDFs/2024-Company-Law.pdf)
 
 ---
-
-✅ **保存后执行以下命令以更新博客：**
-
-```bash
-hugo --minify
-git add .
-git commit -m "add: 万圣节看"
-git push origin main
-```

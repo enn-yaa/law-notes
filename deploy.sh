@@ -18,9 +18,8 @@ fi
 
 echo "🧱 构建 Hugo..."
 
-# 先清理旧产物，避免已删除的页面残留在线上
-rm -rf public resources
-
+# 构建。--cleanDestinationDir 会自动清除 public/ 中不再生成的旧页面，
+# 无需手动 rm -rf（手动删除在 Windows 上易触发权限问题且有误删风险）。
 hugo --cleanDestinationDir --minify
 
 
