@@ -147,7 +147,10 @@ if [ "$MODE" = "--preview" ]; then
     step "启动本地预览服务器"
     info "访问 http://localhost:1313/ 查看效果，按 Ctrl+C 停止"
     echo
-    exec hugo server -D --buildDrafts
+    # --renderToMemory: 只在内存中渲染，不写入 public/。
+    # 否则 hugo server 会把开发版产物（含 livereload 脚本、localhost 链接）
+    # 写进 public/，污染下次部署的构建结果。
+    exec hugo server -D --buildDrafts --renderToMemory
 fi
 
 # =====================================
