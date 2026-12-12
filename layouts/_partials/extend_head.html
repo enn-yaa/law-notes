@@ -1,0 +1,22 @@
+{{- /*
+  自定义 head 扩展（PaperMod 会在这里调用）
+
+  ⚠️ 文件名和目录必须完全一致：
+     layouts/_partials/extend_head.html
+     主题里写的是 partial "extend_head.html"，Hugo 0.146+ 的规范目录是
+     layouts/_partials/（旧文档里的 layouts/partials/ 在 0.146 起已不再被查找）。
+     放错位置不会报错，只会静默不生效 —— 也就是统计一直是 0。
+
+  Umami 说明：
+  - data-domains 只做「上报过滤」：只统计列表内的主机名。
+  - 填 law.xuufaa.com（纯主机名，不带 https:// 和结尾斜杠）。
+  - hugo.IsProduction：本地 hugo server 预览时不输出脚本，避免污染数据。
+*/ -}}
+{{- with site.Params.umami }}
+{{- if and .websiteId (hugo.IsProduction | or (eq site.Params.env "production")) }}
+<script defer
+  src="{{ .scriptURL | default "https://cloud.umami.is/script.js" }}"
+  data-website-id="{{ .websiteId }}"
+  {{- with .domains }} data-domains="{{ delimit . "," }}"{{ end }}></script>
+{{- end }}
+{{- end }}

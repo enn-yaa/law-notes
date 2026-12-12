@@ -62,6 +62,12 @@ url = "mailto:law@xuufaa.com"
 favicon = "favicon.ico"
 
 
+# Umami 访问统计（读取方：layouts/_partials/extend_head.html）
+[params.umami]
+websiteId = "f8e8b2aa-1818-429f-b333-1ce69569c793"
+domains = ["law.xuufaa.com"]
+
+
 
 [outputs]
 home = ["HTML", "RSS", "JSON"]
